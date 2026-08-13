@@ -1,0 +1,82 @@
+  /* parti a propos */
+   .section_apropos{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width:100%;
+    margin:0 auto;
+    margin-top:3rem;
+    padding:1rem;
+
+   }
+   @media screen and (max-width:900px) {
+      .section_apropos{
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    width:100%;
+    margin:0 auto;
+    margin-top:3rem;
+    padding:1rem;
+   }
+   .corpy{
+    display: none;
+   }
+  }
+   .apropos h1{
+    padding:1rem;
+     font-size: xx-large;
+     
+   }
+   .apropos p{
+    padding:2rem;
+    font-size:24px;
+    text-align: justify;
+   }
+   .apropos img{
+    width: 200px;
+    height: 100px;
+   }
+   .apropos_image img{
+    width:400px;
+    height:380px;
+  
+   }
+      .apropos_image{
+        margin-top:5rem;
+        margin-right:2rem;
+      }
+      .apropos a{
+        text-decoration: none;
+        padding:1.5rem;
+        border-radius:0.6;
+        background-color: #F6FAFD;
+        color: black;
+        margin:0 auto;
+        font-size:17px;
+      }
+       .apropos a:hover{
+        cursor: pointer;
+        color: green;
+       }
+       .condition{
+         
+        margin:  0 auto;
+        width:90%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        padding:1rem;
+        margin:1rem 3rem;
+        gap:2rem;
+       }
+       .condition h2{
+        padding:10px 10px;
+       }
+       .par p:hover{
+        border:2px solid green;
+       }
+        
+   /* fin parti a propos */
+  

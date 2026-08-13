@@ -1,0 +1,195 @@
+ /* parti details */
+   .block_detail{
+    margin:0 auto;
+    
+    width:85%;
+    margin-bottom:4rem;
+   }
+      .titre_detail{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        margin-top:1rem;
+      }
+      .titre_detail p{
+         
+        width:35%;
+
+      }
+       .titre_detail h1{
+         
+        width:40%;
+
+      }
+      .image_detaille{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap:1.5rem;
+        margin-top:2rem;
+      }
+      .image_detaille img{
+        width:240px;
+        height:395px;
+        border-radius:1rem;
+      }
+      @media screen and (max-width:900px) {
+         .titre_detail{
+        display: flex;
+        flex-direction:column;
+        align-items: center;
+        justify-content: space-around;
+        margin-top:1rem;
+        gap:2rem;
+      }
+      .image_detaille{
+        display: flex;
+        flex-direction:column;
+        justify-content: center;
+        align-items: center;
+        gap:1rem;
+        margin-top:2rem;
+      }
+      .sec_reforestation {
+          
+          width:80%;
+      
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          gap:2rem;
+          margin:0 auto;
+          text-align: justify;
+          margin-bottom:3rem;
+
+        }
+         .sec_vegetation{
+           
+          width:80%;
+      
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          gap:2rem;
+          margin:0 auto;
+           margin-bottom:3rem;
+
+        }
+      }
+       .danila h3{
+        padding-bottom:12px;
+       }
+        .erik h3{
+        padding-bottom:12px;
+       }
+      .danila img{
+         width:240px;
+        height:300px;
+        border-radius:1rem;
+      }
+        .danila{
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: start;
+          gap:1.6rem;
+        }
+        
+         .erik img{
+         width:240px;
+        height:300px;
+        border-radius:1rem;
+      }
+        .erik{
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: start;
+          gap:1.6rem;
+        }
+       
+        .sec_reforestation p{
+          text-align: justify;
+        }
+        .sec_reforestation{
+          
+          width:80%;
+           text-align: justify;
+          display: flex;
+        
+          justify-content: center;
+          align-items: center;
+          gap:2rem;
+          margin:0 auto;
+          margin-bottom:3rem;
+
+        }
+        .img_reforestation img{
+          width:400px;
+          height:300px;
+          border-radius:1rem;
+        }
+         
+        .sec_vegetation{
+           
+          width:80%;
+           text-align: justify;
+          display: flex;
+           
+          justify-content: center;
+          align-items: center;
+          gap:2rem;
+          margin:0 auto;
+           margin-bottom:3rem;
+
+        }
+        .im_vegetation img{
+          width:400px;
+          height:300px;
+          border-radius:1rem;
+        }
+    .lean_more1{
+    display: flex;
+    flex-direction: row;
+     justify-content:center;
+    align-items: center;
+    margin-top:-3.5rem;
+   
+    width:70%;
+    margin-left:1rem;
+
+     
+  }
+  .lean_more1 svg{
+    background-color: #F6FAFD;
+    width:30px;
+    height:30px;
+    border-radius:50%;
+    
+  }
+  .lean_more1 a{
+    text-decoration: none;
+   color:black;
+   border: 2px solid black;
+   border-radius:0.9rem;
+   padding:0.3rem 0.3rem;
+   width:100%;
+   background-color: #F6FAFD;
+   text-align: center;
+   
+  }
+  .BeautyAnd{
+    background-color: rgb(161, 189, 161);
+    border-radius:1rem;
+    padding:0.3rem;
+  }
+  .ligne_separation{
+    width:100%;
+    background:linear-gradient(#ffff ,green);
+    margin:1rem;
+  }
+   /* fin parti details */
